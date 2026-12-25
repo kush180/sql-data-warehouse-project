@@ -76,12 +76,9 @@ BEGIN
         -- Remove existing records before loading fresh data
         TRUNCATE TABLE bronze.crm_cust_info;
 
-        -- Load customer data from the source CSV file
-        -- FIRSTROW = 2 skips the header row
-        -- FIELDTERMINATOR = ',' specifies comma-separated values
-        -- TABLOCK acquires a table-level lock during bulk loading
+        -- Replace 'your file path' with the local path to the corresponding CSV file.
         BULK INSERT bronze.crm_cust_info
-        FROM 'D:\DA Bootcamp\Projects\SQL DWH\datasets\source_crm\cust_info.csv'
+        FROM 'your file path'
         WITH (
             FIRSTROW = 2,
             FIELDTERMINATOR = ',',
@@ -107,8 +104,9 @@ BEGIN
 
         TRUNCATE TABLE bronze.crm_prd_info;
 
+        -- Replace 'your file path' with the local path to the corresponding CSV file.
         BULK INSERT bronze.crm_prd_info
-        FROM 'D:\DA Bootcamp\Projects\SQL DWH\datasets\source_crm\prd_info.csv'
+        FROM 'your file path'
         WITH (
             FIRSTROW = 2,
             FIELDTERMINATOR = ',',
@@ -133,8 +131,9 @@ BEGIN
 
         TRUNCATE TABLE bronze.crm_sales_details;
 
+        -- Replace 'your file path' with the local path to the corresponding CSV file.
         BULK INSERT bronze.crm_sales_details
-        FROM 'D:\DA Bootcamp\Projects\SQL DWH\datasets\source_crm\sales_details.csv'
+        FROM 'your file path'
         WITH (
             FIRSTROW = 2,
             FIELDTERMINATOR = ',',
@@ -169,8 +168,9 @@ BEGIN
 
         TRUNCATE TABLE bronze.erp_cust_az12;
 
+        -- Replace 'your file path' with the local path to the corresponding CSV file.
         BULK INSERT bronze.erp_cust_az12
-        FROM 'D:\DA Bootcamp\Projects\SQL DWH\datasets\source_erp\CUST_AZ12.csv'
+        FROM 'your file path'
         WITH (
             FIRSTROW = 2,
             FIELDTERMINATOR = ',',
@@ -195,8 +195,9 @@ BEGIN
 
         TRUNCATE TABLE bronze.erp_loc_a101;
 
+        -- Replace 'your file path' with the local path to the corresponding CSV file.
         BULK INSERT bronze.erp_loc_a101
-        FROM 'D:\DA Bootcamp\Projects\SQL DWH\datasets\source_erp\LOC_A101.csv'
+        FROM 'your file path'
         WITH (
             FIRSTROW = 2,
             FIELDTERMINATOR = ',',
@@ -221,8 +222,9 @@ BEGIN
 
         TRUNCATE TABLE bronze.erp_px_cat_g1v2;
 
+        -- Replace 'your file path' with the local path to the corresponding CSV file.
         BULK INSERT bronze.erp_px_cat_g1v2
-        FROM 'D:\DA Bootcamp\Projects\SQL DWH\datasets\source_erp\PX_CAT_G1V2.csv'
+        FROM 'your file path'
         WITH (
             FIRSTROW = 2,
             FIELDTERMINATOR = ',',
